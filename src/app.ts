@@ -5,15 +5,20 @@ import express, {
   type Request,
   type Response,
 } from 'express';
-import { attachCurrentUser } from './modules/auth/middleware.js';
+import {
+  attachCurrentUser,
+  requirePartnerApiKey,
+} from './modules/auth/middleware.js';
 import { createAuthRouter } from './modules/auth/routes.js';
 import { createEventsRouter } from './modules/events/routes.js';
+import { createPartnerRouter } from './modules/partner/routes.js';
 import { createPurchasesRouter } from './modules/purchases/routes.js';
 import { renderLayout } from './views/layout.js';
 
 export function createApp(): Express {
   const app = express();
 
+  app.use('/api/partner', requirePartnerApiKey);
   app.use(cookieParser());
   app.use(express.urlencoded({ extended: false }));
   app.use(express.json());
@@ -26,6 +31,7 @@ export function createApp(): Express {
   app.use(createAuthRouter());
   app.use(createEventsRouter());
   app.use(createPurchasesRouter());
+  app.use('/api/partner', createPartnerRouter());
 
   // Error handler
   app.use(
