@@ -1,7 +1,7 @@
 {
   "project": "catraca",
   "prd": "docs/PRD.md",
-  "updatedAt": "2026-12-30T12:01:00-03:00",
+  "updatedAt": "2026-12-30T12:06:00-03:00",
   "features": [
     {
       "id": "F01",
@@ -17,11 +17,11 @@
       "id": "F02",
       "slug": "F02-events-catalog",
       "wave": 2,
-      "status": "pending",
+      "status": "completed",
       "spec": "docs/features/F02-events-catalog/spec.md",
       "plan": "docs/features/F02-events-catalog/plan.md",
       "contract": "docs/features/F02-events-catalog/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F02-events-catalog/evaluations/eval-01.md"
     },
     {
       "id": "F03",
