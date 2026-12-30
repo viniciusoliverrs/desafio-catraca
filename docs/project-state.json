@@ -1,7 +1,27 @@
 {
   "project": "catraca",
   "prd": "docs/PRD.md",
-  "updatedAt": "2026-12-30T12:12:00-03:00",
+  "updatedAt": "2026-12-30T13:00:00-03:00",
+  "parallelWave": {
+    "wave": 4,
+    "pullRequests": [
+      {
+        "feature": "F04",
+        "number": 1,
+        "url": "https://github.com/viniciusoliverrs/desafio-catraca/pull/1"
+      },
+      {
+        "feature": "F05",
+        "number": 2,
+        "url": "https://github.com/viniciusoliverrs/desafio-catraca/pull/2"
+      },
+      {
+        "feature": "F06",
+        "number": 3,
+        "url": "https://github.com/viniciusoliverrs/desafio-catraca/pull/3"
+      }
+    ]
+  },
   "features": [
     {
       "id": "F01",
@@ -37,31 +57,34 @@
       "id": "F04",
       "slug": "F04-partner-api",
       "wave": 4,
-      "status": "pending",
+      "status": "completed",
+      "pr": "https://github.com/viniciusoliverrs/desafio-catraca/pull/1",
       "spec": "docs/features/F04-partner-api/spec.md",
       "plan": "docs/features/F04-partner-api/plan.md",
       "contract": "docs/features/F04-partner-api/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F04-partner-api/evaluations/eval-01.md"
     },
     {
       "id": "F05",
       "slug": "F05-checkin-dashboard",
       "wave": 4,
-      "status": "pending",
+      "status": "completed",
+      "pr": "https://github.com/viniciusoliverrs/desafio-catraca/pull/2",
       "spec": "docs/features/F05-checkin-dashboard/spec.md",
       "plan": "docs/features/F05-checkin-dashboard/plan.md",
       "contract": "docs/features/F05-checkin-dashboard/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F05-checkin-dashboard/evaluations/eval-01.md"
     },
     {
       "id": "F06",
       "slug": "F06-event-cancellation",
       "wave": 4,
-      "status": "pending",
+      "status": "completed",
+      "pr": "https://github.com/viniciusoliverrs/desafio-catraca/pull/3",
       "spec": "docs/features/F06-event-cancellation/spec.md",
       "plan": "docs/features/F06-event-cancellation/plan.md",
       "contract": "docs/features/F06-event-cancellation/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F06-event-cancellation/evaluations/eval-01.md"
     }
   ]
 }
