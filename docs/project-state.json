@@ -1,7 +1,7 @@
 {
   "project": "catraca",
   "prd": "docs/PRD.md",
-  "updatedAt": "2026-12-30T12:06:00-03:00",
+  "updatedAt": "2026-12-30T12:12:00-03:00",
   "features": [
     {
       "id": "F01",
@@ -27,11 +27,11 @@
       "id": "F03",
       "slug": "F03-purchases-gateway",
       "wave": 3,
-      "status": "pending",
+      "status": "completed",
       "spec": "docs/features/F03-purchases-gateway/spec.md",
       "plan": "docs/features/F03-purchases-gateway/plan.md",
       "contract": "docs/features/F03-purchases-gateway/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F03-purchases-gateway/evaluations/eval-01.md"
     },
     {
       "id": "F04",
