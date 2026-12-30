@@ -5,12 +5,9 @@ import express, {
   type Request,
   type Response,
 } from 'express';
-import {
-  AuthenticatedRequest,
-  attachCurrentUser,
-  requireOrganizer,
-} from './modules/auth/middleware.js';
+import { attachCurrentUser } from './modules/auth/middleware.js';
 import { createAuthRouter } from './modules/auth/routes.js';
+import { createEventsRouter } from './modules/events/routes.js';
 import { renderLayout } from './views/layout.js';
 
 export function createApp(): Express {
@@ -26,31 +23,7 @@ export function createApp(): Express {
   });
 
   app.use(createAuthRouter());
-
-  // Temporary placeholders replaced by F02
-  app.get('/', (req: AuthenticatedRequest, res: Response) => {
-    res.send(
-      renderLayout({
-        title: 'Vitrine',
-        user: req.user,
-        body: '<h1>Eventos disponíveis</h1><p>Nenhum evento publicado no momento.</p>',
-      }),
-    );
-  });
-
-  app.get(
-    '/organizer',
-    requireOrganizer,
-    (req: AuthenticatedRequest, res: Response) => {
-      res.send(
-        renderLayout({
-          title: 'Área do Organizador',
-          user: req.user,
-          body: '<h1>Área do Organizador</h1><p>Gerencie seus eventos.</p>',
-        }),
-      );
-    },
-  );
+  app.use(createEventsRouter());
 
   // Error handler
   app.use(
