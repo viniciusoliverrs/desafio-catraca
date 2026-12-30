@@ -1,17 +1,17 @@
 {
   "project": "catraca",
   "prd": "docs/PRD.md",
-  "updatedAt": "2026-12-30T11:55:00-03:00",
+  "updatedAt": "2026-12-30T12:01:00-03:00",
   "features": [
     {
       "id": "F01",
       "slug": "F01-auth-access",
       "wave": 1,
-      "status": "pending",
+      "status": "completed",
       "spec": "docs/features/F01-auth-access/spec.md",
       "plan": "docs/features/F01-auth-access/plan.md",
       "contract": "docs/features/F01-auth-access/contract.md",
-      "latestEvaluation": null
+      "latestEvaluation": "docs/features/F01-auth-access/evaluations/eval-01.md"
     },
     {
       "id": "F02",
