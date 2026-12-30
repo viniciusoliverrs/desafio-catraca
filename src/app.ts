@@ -10,6 +10,7 @@ import {
   requirePartnerApiKey,
 } from './modules/auth/middleware.js';
 import { createAuthRouter } from './modules/auth/routes.js';
+import { createCheckinRouter } from './modules/checkin/routes.js';
 import { createEventsRouter } from './modules/events/routes.js';
 import { createPartnerRouter } from './modules/partner/routes.js';
 import { createPurchasesRouter } from './modules/purchases/routes.js';
@@ -32,6 +33,7 @@ export function createApp(): Express {
   app.use(createEventsRouter());
   app.use(createPurchasesRouter());
   app.use('/api/partner', createPartnerRouter());
+  app.use(createCheckinRouter());
 
   // Error handler
   app.use(
