@@ -8,6 +8,7 @@ import express, {
 import { attachCurrentUser } from './modules/auth/middleware.js';
 import { createAuthRouter } from './modules/auth/routes.js';
 import { createEventsRouter } from './modules/events/routes.js';
+import { createPurchasesRouter } from './modules/purchases/routes.js';
 import { renderLayout } from './views/layout.js';
 
 export function createApp(): Express {
@@ -24,6 +25,7 @@ export function createApp(): Express {
 
   app.use(createAuthRouter());
   app.use(createEventsRouter());
+  app.use(createPurchasesRouter());
 
   // Error handler
   app.use(
